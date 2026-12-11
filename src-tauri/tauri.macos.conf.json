@@ -1,0 +1,14 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "identifier": "dev.clegg.hexregius",
+  "build": {
+    "beforeDevCommand": "python3 -I scripts/build_frontend.py",
+    "beforeBuildCommand": "python3 -I scripts/build_frontend.py",
+    "devUrl": null,
+    "frontendDist": "../dist"
+  },
+  "bundle": {
+    "targets": ["app", "dmg"],
+    "createUpdaterArtifacts": false
+  }
+}
